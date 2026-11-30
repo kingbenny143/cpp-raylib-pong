@@ -1,62 +1,78 @@
-# Raylib Pong
+# 🎮 C++ Raylib Pong Game
 
-A classic Pong-style game built with C++ and raylib. Play against a simple CPU-controlled paddle, keep the ball in play, and score by getting it past your opponent.
+A classic Pong arcade game developed using **C++** and the **raylib** game development library.
 
-## Features
+This project is part of my journey into 2D game development using C++ and raylib.
 
-- Single-player game against a CPU paddle
-- Ball and paddle collision detection
-- Score tracking for both sides
-- 1280 × 800 game window with a 60 FPS target
-- Simple, colorful court rendered with raylib
+## 📸 About the Game
 
-## Technologies
+This is a simple two-player-style Pong experience featuring a human-controlled paddle and a CPU-controlled opponent.
 
-- C++20
-- [raylib](https://www.raylib.com/)
-- Visual Studio solution and C++ project
+### Features
 
-## Controls
+- Classic Pong gameplay
+- Player paddle movement
+- CPU paddle opponent
+- Ball movement and bouncing
+- Paddle collision detection
+- Score tracking
+- Custom game colors
+
+## 🛠️ Technologies Used
+
+- **Language:** C++
+- **Library:** raylib
+- **IDE:** Visual Studio 2022
+
+## 🎮 Controls
 
 | Key | Action |
-| --- | --- |
-| Up Arrow | Move your paddle up |
-| Down Arrow | Move your paddle down |
-| Close window / Escape | Quit the game |
+|---|---|
+| UP Arrow | Move paddle up |
+| DOWN Arrow | Move paddle down |
 
-## Requirements
+## 🚀 Getting Started
 
-- Windows
-- Visual Studio with the **Desktop development with C++** workload and a Windows SDK
-- raylib installed and configured for the selected project configuration and platform, including its headers, library, and runtime DLLs
+### Prerequisites
 
-The project files do not bundle raylib. Ensure the raylib include and library paths and linker dependencies are available in your Visual Studio setup. The project currently specifies the `v145` platform toolset; use a Visual Studio installation with that toolset, or retarget the project to a toolset installed on your machine.
+- Visual Studio 2022
+- C++ development workload
+- raylib library
 
-## Build and run
+### Run the Game
 
-1. Install Visual Studio and configure raylib for the project.
-2. Open [`Pong Game.slnx`](Pong%20Game.slnx) in Visual Studio.
-3. Select the `x64` platform and either `Debug` or `Release`.
-4. Build the solution using **Build > Build Solution**.
-5. Run the `Pong Game` project. Make sure required raylib runtime DLLs are available beside the executable or on `PATH`.
+1. Clone this repository.
+2. Open the project in Visual Studio 2022.
+3. Configure raylib in your development environment.
+4. Build and run the project.
 
-The Visual Studio project and source paths are kept in their existing layout to preserve the solution configuration.
+## 📚 What I Learned
 
-## What I learned
+Through this project, I practiced:
 
-- Structuring a small C++ game with classes for the ball and paddles
-- Using raylib to create a window, draw game objects, and read keyboard input
-- Updating game state in a frame-based game loop
-- Handling collisions and keeping score
-- Opening and building a C++ project in Visual Studio
+- C++ classes and objects
+- Inheritance
+- Functions and methods
+- Game loops
+- Collision detection
+- Basic game physics
+- Working with the raylib library
 
-## Future improvements
+## 🔮 Future Improvements
 
-- Add a start screen, pause menu, and restart option
-- Add difficulty settings and more advanced CPU behavior
-- Add sound effects and configurable controls
-- Improve game-state handling and add tests where practical
+- Main menu
+- Pause and resume functionality
+- Increasing ball speed
+- Sound effects
+- Difficulty levels
+- Game-over screen
 
-## License
+## 👨‍💻 Developer
 
-This project is available under the MIT License. See [`LICENSE`](LICENSE) for details.
+Created by **Anish Raj Anand**.
+
+This is one of my beginner projects while learning C++ and 2D game development.
+
+## 📄 License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
