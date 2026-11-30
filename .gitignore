@@ -1,0 +1,41 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+out/
+build/
+
+# Compiled files and debug symbols
+*.exe
+*.dll
+*.ilk
+*.lib
+*.obj
+*.pdb
+*.pch
+*.idb
+*.ipch
+*.exp
+*.tlog/
+*.log
+*.recipe
+*.lastbuildstate
+*.FileListAbsolute.txt
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
